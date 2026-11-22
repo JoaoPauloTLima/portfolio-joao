@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Acessar mensagens | João P.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+    <script type="module" src="app.js"></script>
+</head>
+
+<body class="auth-page">
+    <main class="auth-layout"><a class="back-link" href="index.html">← Voltar ao portfólio</a>
+        <section class="auth-card"><a class="marca" href="index.html"><span class="marca-icon">JP</span><span>João
+                    P.<small>Mensagens privadas</small></span></a>
+            <div class="auth-intro"><span class="eyebrow">ÁREA DE CONTATO</span>
+                <h1>Vamos conversar.</h1>
+                <p>Entre na sua conta ou crie um cadastro para enviar mensagens.</p>
+            </div>
+            <div class="tabs"><button id="tab-login" class="tab active" type="button">Entrar</button><button
+                    id="tab-cadastro" class="tab" type="button">Criar conta</button></div>
+            <form id="form-auth" class="form-stack"><label>Seu e-mail<input id="email" type="email" autocomplete="email"
+                        placeholder="voce@email.com" required></label><label>Senha<input id="senha" type="password"
+                        minlength="8" autocomplete="current-password" placeholder="Mínimo de 8 caracteres"
+                        required></label><label id="confirm-wrap" hidden>Confirmar senha<input id="confirmar"
+                        type="password" minlength="8" autocomplete="new-password"
+                        placeholder="Digite a senha novamente"></label><button class="btn btn-primary full"
+                    id="submit-auth" type="submit">Entrar</button></form>
+            <button class="text-button" id="esqueci" type="button">Esqueci minha senha</button>
+            <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+            <p class="privacy-note">Não compartilhe sua senha com ninguém. O cadastro usa autenticação por e-mail e as
+                conversas são privadas.</p>
+        </section>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Troque pelo UID real da conta administradora.
+    function isAdmin() {
+      return request.auth != null && request.auth.uid == "COLOQUE_AQUI_SEU_UID";
+    }
+    function isOwner(conversationId) {
+      return request.auth != null && request.auth.uid == conversationId;
+    }
+
+    match /conversations/{conversationId} {
+      allow read: if isAdmin() || isOwner(conversationId);
+      allow create: if isOwner(conversationId)
+        && request.resource.data.userUid == request.auth.uid;
+      allow update: if (isAdmin() || isOwner(conversationId))
+        && request.resource.data.userUid == resource.data.userUid;
+      allow delete: if false;
+
+      match /messages/{messageId} {
+        allow read: if isAdmin() || isOwner(conversationId);
+        allow create: if (isAdmin() || isOwner(conversationId))
+          && request.resource.data.senderUid == request.auth.uid
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 2000;
+        allow update, delete: if false;
+      }
+    }
+  }
+}

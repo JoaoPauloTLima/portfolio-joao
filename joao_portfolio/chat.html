@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mensagens | João P.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chat.css">
+    <script type="module" src="app.js"></script>
+</head>
+
+<body class="chat-page">
+    <header class="chat-top"><a class="marca" href="index.html"><span class="marca-icon">JP</span><span>João
+                P.<small>Central de mensagens</small></span></a>
+        <div class="chat-top-right"><span id="user-label"></span><button class="icon-btn" id="sair">Sair</button></div>
+    </header>
+    <main class="chat-shell">
+        <aside class="chat-sidebar">
+            <div class="sidebar-heading">
+                <div><span class="eyebrow">CONVERSAS</span>
+                    <h2>Mensagens</h2>
+                </div><span class="online-dot" title="Conta conectada"></span>
+            </div>
+            <div id="conversation-list" class="conversation-list">
+                <p class="chat-hint">Carregando conversas...</p>
+            </div>
+        </aside>
+        <section class="chat-main">
+            <div class="chat-heading">
+                <div class="avatar">JP</div>
+                <div><strong id="chat-title">Conversa com João P.</strong><small id="chat-subtitle">Mensagens
+                        privadas</small></div>
+            </div>
+            <div id="messages" class="messages">
+                <div class="welcome-message">
+                    <div class="welcome-icon">✦</div>
+                    <h2>Olá! Que bom ter você por aqui.</h2>
+                    <p>Esta é sua conversa privada com João. Envie uma mensagem para começar.</p>
+                </div>
+            </div>
+            <form id="message-form" class="message-form"><input id="message-input" maxlength="2000"
+                    placeholder="Escreva sua mensagem..." autocomplete="off" aria-label="Escreva sua mensagem"
+                    required><button type="submit" aria-label="Enviar mensagem">Enviar ↑</button></form>
+            <p id="chat-feedback" class="chat-feedback" role="status"></p>
+        </section>
+    </main>
+    <script type="module"></script>
+</body>
+
+</html>

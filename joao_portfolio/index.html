@@ -1,109 +1,507 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio pessoal de João P., estudante de Computação.">
-  <title>João P. | Portfólio</title>
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfólio pessoal de João P., estudante de Ciência da Computação no CEUB.">
+<title>João P. Lima | Portfólio</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
 </head>
+
 <body>
-  <header class="topo">
-    <div class="container topo-inner">
-      <a class="marca" href="#inicio"><span class="marca-icon">JP</span><span>João P.<small>Portfólio pessoal</small></span></a>
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a><a href="#competencias">Competências</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
-      </nav>
-      <div class="controles">
-        <button class="icon-btn" id="diminuir" aria-label="Diminuir fonte" title="Diminuir fonte">A−</button>
-        <button class="icon-btn" id="resetar" aria-label="Restaurar fonte" title="Restaurar fonte">A</button>
-        <button class="icon-btn" id="aumentar" aria-label="Aumentar fonte" title="Aumentar fonte">A+</button>
-        <button class="icon-btn" id="tema" aria-pressed="false">☾ Tema</button>
-        <a class="btn btn-primary btn-small" href="login.html">Entrar</a>
-      </div>
-      <button class="menu-mobile" id="menu-mobile" aria-label="Abrir menu">☰</button>
-    </div>
-  </header>
+<header class="topo">
+<div class="container topo-inner">
 
-  <main class="container">
-    <section class="hero section" id="inicio">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="status-dot"></span> Estudante de Computação</span>
-        <h1>Olá, eu sou o <span>João P.</span></h1>
-        <p class="hero-lead">Tenho interesse por tecnologia, desenvolvimento e pelo funcionamento seguro dos sistemas. Este espaço reúne um pouco sobre mim, meus estudos e projetos.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projetos">Conheça meus projetos <span>↗</span></a>
-          <a class="btn btn-outline" href="login.html">Conversar comigo</a>
-        </div>
-        <div class="hero-meta"><span>⌘ Tecnologia</span><span>◈ Aprendizado contínuo</span><span>⌁ Projetos acadêmicos</span></div>
-      </div>
-      <div class="hero-photo-wrap">
-        <div class="photo-glow"></div>
-        <img class="hero-photo" src="img/joao.jpg" alt="Foto de João P.">
-        <div class="photo-caption"><span class="caption-mark">✦</span><span><strong>João P.</strong><small>Estudante de Computação</small></span></div>
-      </div>
-    </section>
+<a class="marca" href="#inicio">
+<span class="marca-icon">JP</span>
+<span>João P.<small>Portfólio pessoal</small></span>
+</a>
 
-    <section class="section about-panel" id="sobre">
-      <div class="section-heading"><span class="eyebrow">01 / SOBRE MIM</span><h2>Um pouco sobre mim</h2></div>
-      <div class="about-content">
-        <p>Sou estudante da área de Tecnologia da Informação e gosto de aprender como a tecnologia funciona na prática. Tenho interesse especial em <strong>Segurança da Informação</strong>, <strong>Redes de Computadores</strong>, <strong>Proteção de Sistemas</strong> e <strong>Banco de Dados</strong>.</p>
-        <p>Este portfólio é um espaço para apresentar minha trajetória de aprendizado, compartilhar trabalhos acadêmicos e facilitar o contato comigo.</p>
-      </div>
-    </section>
+<nav class="nav" aria-label="Navegação principal">
+<a href="#sobre">Sobre</a>
+<a href="#formacao">Formação</a>
+<a href="#competencias">Competências</a>
+<a href="#projetos">Projetos</a>
+<a href="#cursos">Estudos</a>
+<a href="#contato">Contato</a>
+</nav>
 
-    <section class="section" id="competencias">
-      <div class="section-heading heading-row"><div><span class="eyebrow">02 / CONHECIMENTOS</span><h2>Áreas de estudo</h2><p>Pesquise por assunto, tecnologia ou conceito.</p></div>
-        <label class="search-wrap"><span aria-hidden="true">⌕</span><input type="search" id="pesquisa" placeholder="Pesquisar competências..." aria-label="Pesquisar competências"></label>
-      </div>
-      <div class="cards-grid" id="cards">
-        <article class="info-card" data-tags="segurança redes https mqtt proteção riscos"><span class="card-number">01</span><div class="card-icon">⌁</div><h3>Segurança & Redes</h3><p>Estudo de redes, protocolos como HTTPS e MQTT, análise de riscos e medidas de proteção de sistemas.</p><span class="pill">Foco de interesse</span></article>
-        <article class="info-card" data-tags="banco dados sql modelagem 1fn 3fn brmodelo"><span class="card-number">02</span><div class="card-icon">▤</div><h3>Banco de Dados</h3><p>Modelagem entidade-relacionamento, normalização de tabelas e consultas utilizando SQL.</p><span class="pill">Dados</span></article>
-        <article class="info-card" data-tags="computação autômatos teoria grafos algoritmos"><span class="card-number">03</span><div class="card-icon">⌘</div><h3>Fundamentos da Computação</h3><p>Estudo de autômatos finitos, teoria da computação, algoritmos e representação de grafos.</p><span class="pill">Base teórica</span></article>
-        <article class="info-card" data-tags="html css javascript wcag acessibilidade web interfaces"><span class="card-number">04</span><div class="card-icon">⌨</div><h3>Desenvolvimento Web</h3><p>Criação de páginas com HTML, CSS e JavaScript, com atenção à acessibilidade e usabilidade.</p><span class="pill">Em evolução</span></article>
-      </div>
-      <p id="sem-resultado" class="empty" hidden>Nenhuma competência encontrada.</p>
-    </section>
+<div class="controles">
+<button class="icon-btn" id="diminuir" aria-label="Diminuir fonte">A−</button>
+<button class="icon-btn" id="resetar" aria-label="Restaurar fonte">A</button>
+<button class="icon-btn" id="aumentar" aria-label="Aumentar fonte">A+</button>
+<button class="icon-btn" id="tema" aria-pressed="false">☾ Tema</button>
+<a class="btn btn-primary btn-small" href="login.html">Entrar</a>
+</div>
 
-    <section class="section" id="projetos">
-      <div class="section-heading"><span class="eyebrow">03 / EXPERIÊNCIA PRÁTICA</span><h2>Projetos acadêmicos</h2><p>Alguns temas e atividades desenvolvidos durante os estudos.</p></div>
-      <div class="project-box">
-        <button class="carousel-arrow" id="anterior" aria-label="Projeto anterior">‹</button>
-        <div class="carousel-window" aria-live="polite">
-          <article class="project-slide active"><div class="project-art art-one"><span>NETWORK</span><b>01</b><i>⌁</i></div><div class="project-copy"><span class="eyebrow">PROJETO 01</span><h3>Infraestrutura de Rede</h3><p>Planejamento de uma infraestrutura de rede hospitalar, considerando comunicação, segurança, protocolos e análise de riscos.</p><span class="pill">Redes • Segurança</span></div></article>
-          <article class="project-slide"><div class="project-art art-two"><span>DATABASE</span><b>02</b><i>▤</i></div><div class="project-copy"><span class="eyebrow">PROJETO 02</span><h3>Modelagem de Banco de Dados</h3><p>Criação de modelos entidade-relacionamento e normalização de tabelas para organizar os dados e reduzir redundâncias.</p><span class="pill">SQL • Modelagem</span></div></article>
-          <article class="project-slide"><div class="project-art art-three"><span>COMPUTING</span><b>03</b><i>⌘</i></div><div class="project-copy"><span class="eyebrow">PROJETO 03</span><h3>Autômatos e Grafos</h3><p>Estudo e implementação de conceitos de autômatos finitos, minimização de estados e representação de grafos.</p><span class="pill">Algoritmos • Teoria</span></div></article>
-        </div>
-        <button class="carousel-arrow" id="proximo" aria-label="Próximo projeto">›</button>
-      </div>
-      <div class="dots" id="indicadores" aria-label="Selecionar projeto"></div>
-    </section>
+<button class="menu-mobile" id="menu-mobile" aria-label="Abrir menu">☰</button>
+</div>
+</header>
 
-    <section class="contact-banner section" id="contato">
-      <div><span class="eyebrow">04 / CONTATO</span><h2>Vamos conversar?</h2><p>Crie uma conta para iniciar uma conversa privada comigo pelo próprio site.</p></div>
-      <a class="btn btn-light" href="login.html">Acessar mensagens <span>↗</span></a>
-    </section>
-  </main>
+<main class="container">
 
-  <footer class="footer"><div class="container footer-inner"><span>© <span id="ano"></span> João P. — Portfólio pessoal</span><a href="#inicio">Voltar ao topo ↑</a></div></footer>
-  <script>
-    const root=document.documentElement;
-    let fontSize=16;
-    function setFont(n){fontSize=Math.max(13,Math.min(22,n));root.style.setProperty('--base-size',fontSize+'px');}
-    document.getElementById('aumentar').addEventListener('click',()=>setFont(fontSize+1));
-    document.getElementById('diminuir').addEventListener('click',()=>setFont(fontSize-1));
-    document.getElementById('resetar').addEventListener('click',()=>setFont(16));
-    const themeBtn=document.getElementById('tema');
-    themeBtn.addEventListener('click',()=>{const on=document.body.classList.toggle('dark');themeBtn.setAttribute('aria-pressed',String(on));themeBtn.textContent=on?'☀ Tema':'☾ Tema';});
-    const search=document.getElementById('pesquisa'), cards=[...document.querySelectorAll('.info-card')];
-    search.addEventListener('input',()=>{const q=search.value.toLocaleLowerCase('pt-BR').trim();let count=0;cards.forEach(c=>{const match=(c.innerText+' '+c.dataset.tags).toLocaleLowerCase('pt-BR').includes(q);c.hidden=!match;if(match)count++;});document.getElementById('sem-resultado').hidden=count>0;});
-    const slides=[...document.querySelectorAll('.project-slide')], dotsBox=document.getElementById('indicadores');let current=0;
-    function showSlide(n){current=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===current));[...dotsBox.children].forEach((d,i)=>d.classList.toggle('active',i===current));}
-    slides.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Mostrar projeto '+(i+1));b.addEventListener('click',()=>showSlide(i));dotsBox.appendChild(b);});
-    document.getElementById('anterior').addEventListener('click',()=>showSlide(current-1));document.getElementById('proximo').addEventListener('click',()=>showSlide(current+1));showSlide(0);
-    document.getElementById('ano').textContent=new Date().getFullYear();
-    document.getElementById('menu-mobile').addEventListener('click',()=>document.querySelector('.nav').classList.toggle('open'));
-  </script>
+<!-- APRESENTAÇÃO -->
+<section class="hero section" id="inicio">
+
+<div class="hero-copy">
+<span class="eyebrow">
+<span class="status-dot"></span>
+Estudante de Ciência da Computação
+</span>
+
+<h1>Olá, eu sou o <span>João P.</span></h1>
+
+<p class="hero-lead">
+Tenho interesse por tecnologia, desenvolvimento e pelo funcionamento
+seguro dos sistemas. Este espaço reúne um pouco sobre mim, minha
+formação acadêmica e meus projetos.
+</p>
+
+<div class="hero-actions">
+<a class="btn btn-primary" href="#projetos">
+Conheça meus projetos <span>↗️</span>
+</a>
+
+<a class="btn btn-outline" href="#contato">
+Entre em contato
+</a>
+</div>
+
+<div class="hero-meta">
+<span>⌘ Tecnologia</span>
+<span>◈ Aprendizado contínuo</span>
+<span>⌁ Projetos acadêmicos</span>
+</div>
+</div>
+
+<div class="hero-photo-wrap">
+<div class="photo-glow"></div>
+
+<img
+class="hero-photo"
+src="img/joao.jpg"
+alt="Foto de João P. Lima"
+>
+
+<div class="photo-caption">
+<span class="caption-mark">✦</span>
+<span>
+<strong>João P.</strong>
+<small>Estudante de Computação</small>
+</span>
+</div>
+</div>
+</section>
+
+<!-- SOBRE MIM -->
+<section class="section about-panel" id="sobre">
+
+<div class="section-heading">
+<span class="eyebrow">01 / SOBRE MIM</span>
+<h2>Um pouco sobre mim</h2>
+</div>
+
+<div class="about-content">
+<p>
+Sou estudante de Ciência da Computação e gosto de aprender como
+a tecnologia funciona na prática. Tenho interesse especial em
+<strong>Segurança da Informação</strong>,
+<strong>Redes de Computadores</strong>,
+<strong>Proteção de Sistemas</strong> e
+<strong>Banco de Dados</strong>.
+</p>
+
+<p>
+Este portfólio é um espaço para apresentar minha trajetória de
+aprendizado, compartilhar trabalhos acadêmicos e facilitar o
+contato comigo.
+</p>
+</div>
+</section>
+
+<!-- FORMAÇÃO -->
+<section class="section" id="formacao">
+
+<div class="section-heading">
+<span class="eyebrow">02 / FORMAÇÃO ACADÊMICA</span>
+<h2>Minha formação</h2>
+<p>Minha trajetória acadêmica na área de tecnologia.</p>
+</div>
+
+<div class="formation-card">
+
+<div class="formation-icon">🎓</div>
+
+<div class="formation-info">
+<span class="pill">Graduação</span>
+
+<h3>Ciência da Computação</h3>
+
+<p class="institution">
+Centro Universitário de Brasília — CEUB
+</p>
+
+<p>
+Formação voltada à computação, programação, desenvolvimento
+de sistemas, redes de computadores, banco de dados e
+fundamentos da tecnologia.
+</p>
+
+<span class="formation-location">Brasília — DF</span>
+</div>
+
+</div>
+</section>
+
+<!-- COMPETÊNCIAS -->
+<section class="section" id="competencias">
+
+<div class="section-heading heading-row">
+<div>
+<span class="eyebrow">03 / CONHECIMENTOS</span>
+<h2>Áreas de estudo</h2>
+<p>Pesquise por assunto, tecnologia ou conceito.</p>
+</div>
+
+<label class="search-wrap">
+<span aria-hidden="true">⌕</span>
+<input
+type="search"
+id="pesquisa"
+placeholder="Pesquisar competências..."
+aria-label="Pesquisar competências"
+>
+</label>
+</div>
+
+<div class="cards-grid" id="cards">
+
+<article class="info-card" data-tags="segurança redes https mqtt proteção riscos">
+<span class="card-number">01</span>
+<div class="card-icon">⌁</div>
+<h3>Segurança & Redes</h3>
+<p>
+Estudo de redes, protocolos como HTTPS e MQTT, análise de riscos
+e medidas de proteção de sistemas.
+</p>
+<span class="pill">Foco de interesse</span>
+</article>
+
+<article class="info-card" data-tags="banco dados sql modelagem 1fn 3fn brmodelo">
+<span class="card-number">02</span>
+<div class="card-icon">▤</div>
+<h3>Banco de Dados</h3>
+<p>
+Modelagem entidade-relacionamento, normalização de tabelas
+e consultas utilizando SQL.
+</p>
+<span class="pill">Dados</span>
+</article>
+
+<article class="info-card" data-tags="computação autômatos teoria grafos algoritmos">
+<span class="card-number">03</span>
+<div class="card-icon">⌘</div>
+<h3>Fundamentos da Computação</h3>
+<p>
+Estudo de autômatos finitos, teoria da computação,
+algoritmos e representação de grafos.
+</p>
+<span class="pill">Base teórica</span>
+</article>
+
+<article class="info-card" data-tags="html css javascript wcag acessibilidade web interfaces">
+<span class="card-number">04</span>
+<div class="card-icon">⌨</div>
+<h3>Desenvolvimento Web</h3>
+<p>
+Criação de páginas com HTML, CSS e JavaScript,
+com atenção à acessibilidade e usabilidade.
+</p>
+<span class="pill">Em evolução</span>
+</article>
+
+</div>
+
+<p id="sem-resultado" class="empty" hidden>
+Nenhuma competência encontrada.
+</p>
+</section>
+
+<!-- PROJETOS -->
+<section class="section" id="projetos">
+
+<div class="section-heading">
+<span class="eyebrow">04 / EXPERIÊNCIA PRÁTICA</span>
+<h2>Projetos acadêmicos</h2>
+<p>Alguns temas e atividades desenvolvidos durante os estudos.</p>
+</div>
+
+<div class="project-box">
+
+<button class="carousel-arrow" id="anterior" aria-label="Projeto anterior">‹</button>
+
+<div class="carousel-window" aria-live="polite">
+
+<article class="project-slide active">
+<div class="project-art art-one">
+<span>NETWORK</span>
+<b>01</b>
+<i>⌁</i>
+</div>
+
+<div class="project-copy">
+<span class="eyebrow">PROJETO 01</span>
+<h3>Infraestrutura de Rede</h3>
+<p>
+Planejamento de uma infraestrutura de rede hospitalar,
+considerando comunicação, segurança, protocolos e análise de riscos.
+</p>
+<span class="pill">Redes • Segurança</span>
+</div>
+</article>
+
+<article class="project-slide">
+<div class="project-art art-two">
+<span>DATABASE</span>
+<b>02</b>
+<i>▤</i>
+</div>
+
+<div class="project-copy">
+<span class="eyebrow">PROJETO 02</span>
+<h3>Modelagem de Banco de Dados</h3>
+<p>
+Criação de modelos entidade-relacionamento e normalização
+de tabelas para organizar os dados e reduzir redundâncias.
+</p>
+<span class="pill">SQL • Modelagem</span>
+</div>
+</article>
+
+<article class="project-slide">
+<div class="project-art art-three">
+<span>COMPUTING</span>
+<b>03</b>
+<i>⌘</i>
+</div>
+
+<div class="project-copy">
+<span class="eyebrow">PROJETO 03</span>
+<h3>Autômatos e Grafos</h3>
+<p>
+Estudo de conceitos de autômatos finitos, minimização
+de estados e representação de grafos.
+</p>
+<span class="pill">Algoritmos • Teoria</span>
+</div>
+</article>
+
+</div>
+
+<button class="carousel-arrow" id="proximo" aria-label="Próximo projeto">›</button>
+</div>
+
+<div class="dots" id="indicadores" aria-label="Selecionar projeto"></div>
+</section>
+
+<!-- ESTUDOS -->
+<section class="section" id="cursos">
+
+<div class="section-heading">
+<span class="eyebrow">05 / APRENDIZADO</span>
+<h2>Estudos e conhecimentos</h2>
+<p>Assuntos que fazem parte da minha formação e dos meus estudos.</p>
+</div>
+
+<div class="courses-grid">
+
+<article class="course-card">
+<div class="course-icon">💻</div>
+<h3>Programação e Desenvolvimento</h3>
+<p>
+Estudos de lógica de programação, Python, orientação a objetos,
+HTML, CSS e JavaScript.
+</p>
+<span class="pill">Desenvolvimento</span>
+</article>
+
+<article class="course-card">
+<div class="course-icon">🔐</div>
+<h3>Segurança da Informação</h3>
+<p>
+Aprendizado sobre proteção de sistemas, segurança de redes,
+riscos e boas práticas.
+</p>
+<span class="pill">Segurança</span>
+</article>
+
+<article class="course-card">
+<div class="course-icon">🗄️</div>
+<h3>Banco de Dados</h3>
+<p>
+Estudos de SQL, modelagem de dados, diagramas e normalização.
+</p>
+<span class="pill">Banco de Dados</span>
+</article>
+
+<article class="course-card">
+<div class="course-icon">🌐</div>
+<h3>Redes de Computadores</h3>
+<p>
+Conceitos de comunicação entre dispositivos, protocolos
+e infraestrutura de redes.
+</p>
+<span class="pill">Redes</span>
+</article>
+
+</div>
+
+<p class="courses-note">
+Esta seção apresenta áreas de estudo, não certificados oficiais.
+Novos cursos e certificados poderão ser adicionados futuramente.
+</p>
+</section>
+
+<!-- CURRÍCULO -->
+<section class="section" id="curriculo">
+
+<div class="resume-card">
+<div class="resume-icon">📄</div>
+
+<div class="resume-info">
+<span class="eyebrow">06 / CURRÍCULO</span>
+<h2>Meu currículo</h2>
+
+<p>
+Em breve, disponibilizarei meu currículo para download,
+com informações sobre minha formação, conhecimentos e projetos.
+</p>
+
+<span class="pill">Currículo em preparação</span>
+</div>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section class="contact-banner section" id="contato">
+
+<div>
+<span class="eyebrow">07 / CONTATO</span>
+<h2>Vamos conversar?</h2>
+
+<p>
+Quer trocar experiências ou conversar sobre tecnologia?
+Acesse meu GitHub ou envie uma mensagem pelo próprio site.
+</p>
+
+<div class="social-links">
+<a
+href="https://github.com/JoaoPauloTLima"
+target="_blank"
+rel="noopener noreferrer"
+class="social-btn">
+Meu GitHub ↗️
+</a>
+
+<a href="login.html" class="social-btn">
+Conversar pelo site ↗️
+</a>
+</div>
+</div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container footer-inner">
+<span>©️ <span id="ano"></span> João P. Lima — Portfólio pessoal</span>
+<a href="#inicio">Voltar ao topo ↑</a>
+</div>
+</footer>
+
+<script>
+const root = document.documentElement;
+let fontSize = 16;
+
+function setFont(n) {
+fontSize = Math.max(13, Math.min(22, n));
+root.style.setProperty('--base-size', fontSize + 'px');
+}
+
+document.getElementById('aumentar').addEventListener('click', () => setFont(fontSize + 1));
+document.getElementById('diminuir').addEventListener('click', () => setFont(fontSize - 1));
+document.getElementById('resetar').addEventListener('click', () => setFont(16));
+
+const themeBtn = document.getElementById('tema');
+
+themeBtn.addEventListener('click', () => {
+const on = document.body.classList.toggle('dark');
+themeBtn.setAttribute('aria-pressed', String(on));
+themeBtn.textContent = on ? '☀ Tema' : '☾ Tema';
+});
+
+const search = document.getElementById('pesquisa');
+const cards = [...document.querySelectorAll('.info-card')];
+
+search.addEventListener('input', () => {
+const q = search.value.toLocaleLowerCase('pt-BR').trim();
+let count = 0;
+
+cards.forEach(card => {
+const match = (card.innerText + ' ' + card.dataset.tags)
+.toLocaleLowerCase('pt-BR')
+.includes(q);
+
+card.hidden = !match;
+if (match) count++;
+});
+
+document.getElementById('sem-resultado').hidden = count > 0;
+});
+
+const slides = [...document.querySelectorAll('.project-slide')];
+const dotsBox = document.getElementById('indicadores');
+let current = 0;
+
+function showSlide(n) {
+current = (n + slides.length) % slides.length;
+
+slides.forEach((slide, i) => {
+slide.classList.toggle('active', i === current);
+});
+
+[...dotsBox.children].forEach((dot, i) => {
+dot.classList.toggle('active', i === current);
+});
+}
+
+slides.forEach((_, i) => {
+const button = document.createElement('button');
+button.type = 'button';
+button.setAttribute('aria-label', 'Mostrar projeto ' + (i + 1));
+button.addEventListener('click', () => showSlide(i));
+dotsBox.appendChild(button);
+});
+
+document.getElementById('anterior').addEventListener('click', () => showSlide(current - 1));
+document.getElementById('proximo').addEventListener('click', () => showSlide(current + 1));
+
+showSlide(0);
+
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+const mobileButton = document.getElementById('menu-mobile');
+const nav = document.querySelector('.nav');
+
+mobileButton.addEventListener('click', () => {
+nav.classList.toggle('open');
+});
+
+nav.querySelectorAll('a').forEach(link => {
+link.addEventListener('click', () => nav.classList.remove('open'));
+});
+</script>
 </body>
 </html>

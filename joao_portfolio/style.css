@@ -718,3 +718,191 @@ a {
         left: -10px
     }
 }
+/* ==============================
+FORMAÇÃO ACADÊMICA
+============================== */
+
+.formation-card {
+display: flex;
+align-items: flex-start;
+gap: 22px;
+padding: 30px;
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 16px;
+box-shadow: var(--shadow);
+}
+
+.formation-icon {
+display: grid;
+place-items: center;
+min-width: 58px;
+height: 58px;
+background: var(--soft);
+border-radius: 14px;
+font-size: 1.8rem;
+}
+
+.formation-info h3 {
+font: 800 1.35rem Manrope;
+margin: 14px 0 5px;
+}
+
+.formation-info p {
+color: var(--muted);
+margin: 8px 0;
+}
+
+.formation-info .institution {
+color: var(--text);
+font-weight: 700;
+}
+
+.formation-location {
+display: inline-block;
+margin-top: 10px;
+color: var(--muted);
+font-size: .85rem;
+}
+
+/* ==============================
+ESTUDOS E CONHECIMENTOS
+============================== */
+
+.courses-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 18px;
+}
+
+.course-card {
+padding: 26px;
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 15px;
+box-shadow: var(--shadow);
+transition: transform .2s, border-color .2s;
+}
+
+.course-card:hover {
+transform: translateY(-4px);
+border-color: var(--primary);
+}
+
+.course-icon {
+display: grid;
+place-items: center;
+width: 48px;
+height: 48px;
+background: var(--soft);
+border-radius: 12px;
+font-size: 1.5rem;
+margin-bottom: 16px;
+}
+
+.course-card h3 {
+font: 700 1.08rem Manrope;
+margin: 10px 0;
+}
+
+.course-card p {
+color: var(--muted);
+font-size: .9rem;
+}
+
+.courses-note {
+margin-top: 18px;
+color: var(--muted);
+font-size: .82rem;
+}
+
+/* ==============================
+CURRÍCULO
+============================== */
+
+.resume-card {
+display: flex;
+align-items: center;
+gap: 25px;
+padding: 32px;
+background: var(--surface);
+border: 1px solid var(--line);
+border-radius: 18px;
+box-shadow: var(--shadow);
+}
+
+.resume-icon {
+display: grid;
+place-items: center;
+min-width: 65px;
+height: 65px;
+border-radius: 16px;
+background: var(--soft);
+font-size: 2rem;
+}
+
+.resume-info h2 {
+font: 800 1.7rem Manrope;
+margin: 10px 0;
+}
+
+.resume-info p {
+color: var(--muted);
+margin-bottom: 12px;
+}
+
+/* ==============================
+REDES SOCIAIS E CONTATO
+============================== */
+
+.social-links {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+margin-top: 20px;
+}
+
+.social-btn {
+display: inline-flex;
+align-items: center;
+padding: 11px 18px;
+border: 1px solid #ffffff80;
+border-radius: 9px;
+color: white;
+text-decoration: none;
+font-weight: 700;
+font-size: .88rem;
+transition: .2s;
+}
+
+.social-btn:hover {
+background: white;
+color: #253a91;
+transform: translateY(-2px);
+}
+
+/* ==============================
+RESPONSIVIDADE
+============================== */
+
+@media(max-width:680px) {
+.courses-grid {
+grid-template-columns: 1fr;
+}
+
+.formation-card {
+flex-direction: column;
+padding: 24px;
+}
+
+.resume-card {
+align-items: flex-start;
+flex-direction: column;
+padding: 25px;
+}
+
+.social-links {
+flex-direction: column;
+align-items: flex-start;
+}
+}
